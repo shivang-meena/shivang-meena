@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Hi+I'm+Shivang+Meena+👋;Full+Stack+MERN+Developer;Backend+%2B+Performance+Engineering;Building+Real+Products+🚀" alt="Typing SVG" />
+<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Hi+I'm+Shivang+Meena+👋;Full+Stack+MERN+Developer;Backend+%2B+Performance+Engineering;Building+Real+Products+🚀" alt="Typing SVG" /> -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Hi+I'm+Shivang+Meena+%F0%9F%91%8B;Full+Stack+MERN+Developer;Backend+%2B+Performance+Engineering;Building+Real+Products+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
